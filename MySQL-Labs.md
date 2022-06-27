@@ -14,11 +14,11 @@
 
 4. Use MySQL command line to create your Database, tables and insert data in them.
 
-4.a CREATE DATABSE employees;
+   4.a CREATE DATABSE employees;
 
-4.b use employees;
+   4.b use employees;
 
-4.c CREATE TABLE employees_details(firstname varchar(20), lastname varchar(20), stardate date, salary decimal);
+   4.c CREATE TABLE employees_details(firstname varchar(20), lastname varchar(20), stardate date, salary decimal);
 
 5. Loading Data in MySQL Database using the Command line
 
@@ -34,15 +34,15 @@
 
 6. Command line backup and restore:
 
- 6.a Backup using mysqldump utility:
+  6.a Backup using mysqldump utility:
    
     mysqldum -u root employees > employeesbackup.sql
 
- 6.b Restore the backup 
+  6.b Restore the backup 
 
     mysql -u root restore_employees < employeesbackup.sql
  
-6.c Restoring using source command 
+  6.c Restoring using source command 
     mysql source employeesbackup.sql
 
 
