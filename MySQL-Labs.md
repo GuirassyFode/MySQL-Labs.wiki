@@ -34,15 +34,15 @@
 
 6. Command line backup and restore:
 
-  6.a Backup using mysqldump utility:
+   6.a Backup using mysqldump utility:
    
     mysqldum -u root employees > employeesbackup.sql
 
-  6.b Restore the backup 
+   6.b Restore the backup 
 
     mysql -u root restore_employees < employeesbackup.sql
  
-  6.c Restoring using source command 
+   6.c Restoring using source command 
     mysql source employeesbackup.sql
 
 
