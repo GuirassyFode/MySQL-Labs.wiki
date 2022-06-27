@@ -20,6 +20,8 @@
 
 4.c CREATE TABLE employees_details(firstname varchar(20), lastname varchar(20), stardate date, salary decimal);
 
+5. Loading Data in MySQL Database using the Command line
+
      INSERT INTO employees_details (firstname , lastname , stardate , salary ) values("Toto","song", 12/26/2021, 18.6);
 
      INSERT INTO employees_details (firstname , lastname , stardate , salary ) values("yoyo","ted", 12/26/2021, 19.6);
@@ -29,4 +31,18 @@
      INSERT INTO employees_details (firstname , lastname , stardate , salary ) values("Toto","calton", 12/26/2021, 15.6);
 
      INSERT INTO employees_details (firstname , lastname , stardate , salary ) values("Sam","MacClare", 10/26/2021, 20.6);
-  
+
+6. Command line backup and restore:
+
+ 6.a Backup using mysqldump utility:
+   
+    mysqldum -u root employees > employeesbackup.sql
+
+ 6.b Restore the backup 
+
+    mysql -u root restore_employees < employeesbackup.sql
+ 
+6.c Restoring using source command 
+    mysql source employeesbackup.sql
+
+
